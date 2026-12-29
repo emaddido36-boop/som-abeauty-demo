@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سوما بيوتي | منتجات طبيعية للعناية بالشعر والبشرة</title>
+<meta name="description" content="سوما بيوتي: زيوت وأعشاب وخلطات طبيعية للعناية بالشعر والبشرة والأطفال. تجهيز وتغليف على الطلب، والطلب على رسائل إنستجرام.">
+<meta property="og:title" content="سوما بيوتي | منتجات طبيعية للعناية بالشعر والبشرة">
+<meta property="og:description" content="زيوت وأعشاب وخلطات طبيعية، تجهيز على الطلب، وطلب مباشر على رسائل إنستجرام.">
+<meta property="og:image" content="brand.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum:#3B2540;
+    --plum-2:#553459;
+    --violet:#7E5A93;
+    --lilac:#EFE7F2;
+    --cream:#FBF6F2;
+    --gold:#C6A15B;
+    --ink:#2C2130;
+    --muted:#6E6072;
+    --line:#E7DCE9;
+    --shadow:0 14px 40px -18px rgba(59,37,64,.35);
+    --r:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:"El Messiri","Cairo",serif;line-height:1.35;margin:0;font-weight:600}
+  .wrap{width:min(1080px,92vw);margin-inline:auto}
+
+  /* ---------- header ---------- */
+  .hdr{
+    position:sticky;top:0;z-index:50;background:rgba(251,246,242,.86);
+    backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:.25s;
+  }
+  .hdr.on{border-bottom-color:var(--line);box-shadow:0 6px 24px -20px rgba(0,0,0,.6)}
+  .hdr .wrap{display:flex;align-items:center;gap:12px;height:66px}
+  .mark{display:flex;align-items:center;gap:10px}
+  .mark img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 2px 10px rgba(59,37,64,.18)}
+  .mark b{font-family:"El Messiri",serif;font-size:1.06rem;letter-spacing:.2px}
+  .mark span{display:block;font-family:"Cairo",sans-serif;font-size:.66rem;color:var(--muted);font-weight:400;margin-top:-6px;letter-spacing:.6px}
+  .hdr .spacer{flex:1}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:11px 18px;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .btn-primary{background:var(--plum);color:#fff;box-shadow:var(--shadow)}
+  .btn-primary:hover{background:var(--plum-2);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--plum);border-color:#D9C9DD}
+  .btn-ghost:hover{background:#fff}
+  .btn-gold{background:var(--gold);color:#3B2540}
+  .btn-sm{padding:9px 15px;font-size:.86rem}
+  .hdr .btn{padding:9px 16px;font-size:.86rem}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#F7EFF9;
+    background:
+      radial-gradient(120% 90% at 85% 0%, #7E5A93 0%, rgba(126,90,147,0) 55%),
+      linear-gradient(155deg,#2E1B33 0%, #3B2540 45%, #553459 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;
+    background-image:radial-gradient(#C6A15B 1px, transparent 1px);
+    background-size:22px 22px;mask-image:linear-gradient(to bottom,transparent,#000 30%,transparent 85%);
+  }
+  .hero .wrap{position:relative;z-index:2;padding:44px 0 54px}
+  .brandtile{
+    width:104px;height:104px;border-radius:26px;overflow:hidden;
+    border:1px solid rgba(198,161,91,.55);box-shadow:0 18px 40px -18px #000;margin-bottom:22px;
+  }
+  .brandtile img{width:100%;height:100%;object-fit:cover}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:1.4px;
+    color:var(--gold);font-weight:600;margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);opacity:.7}
+  .hero h1{font-size:clamp(1.9rem,7.4vw,3.4rem);letter-spacing:-.2px}
+  .hero p.lead{
+    color:#DCCCE2;font-size:clamp(.98rem,3.9vw,1.12rem);max-width:46ch;margin:16px 0 0;font-weight:300;
+  }
+  .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .hero .btn-primary{background:var(--gold);color:#2E1B33}
+  .hero .btn-primary:hover{background:#D3B173}
+  .hero .btn-ghost{color:#F0E4F3;border-color:rgba(240,228,243,.35)}
+  .hero .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .hero-art{display:none}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+  .chip{
+    font-size:.76rem;padding:7px 13px;border-radius:999px;color:#E8DAEE;
+    border:1px solid rgba(198,161,91,.35);background:rgba(255,255,255,.04);
+  }
+
+  /* ---------- section basics ---------- */
+  section{padding:56px 0}
+  .sec-head{max-width:52ch;margin-bottom:28px}
+  .sec-head .kicker{color:var(--violet);font-weight:600;font-size:.8rem;letter-spacing:1.2px;margin-bottom:8px;display:block}
+  .sec-head h2{font-size:clamp(1.45rem,5.6vw,2.1rem)}
+  .sec-head p{color:var(--muted);margin:10px 0 0;font-size:.96rem}
+  .rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin-bottom:26px;opacity:.5}
+
+  /* ---------- featured ---------- */
+  .feat{display:grid;gap:18px}
+  .card{
+    background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 10px 30px -26px rgba(59,37,64,.7);display:flex;flex-direction:column;
+  }
+  .card .ph{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--lilac)}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .card:hover .ph img{transform:scale(1.04)}
+  .tag{
+    position:absolute;top:12px;inset-inline-start:12px;background:rgba(43,26,48,.82);color:#F3E9F6;
+    font-size:.7rem;padding:6px 11px;border-radius:999px;backdrop-filter:blur(4px);
+  }
+  .card .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card h3{font-size:1.12rem}
+  .card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.8}
+  .card .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px}
+  .price{font-size:.82rem;color:var(--violet);font-weight:600}
+  .price small{display:block;font-weight:400;color:var(--muted);font-size:.72rem}
+  .feat .card .ph{aspect-ratio:4/5}
+  .feat .card h3{font-size:1.22rem}
+
+  /* ---------- products grid ---------- */
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+  .grid .card .ph{aspect-ratio:4/3}
+  .grid .card .body{padding:14px}
+  .grid .card h3{font-size:.98rem}
+  .grid .card p{font-size:.82rem;line-height:1.7}
+  .grid .card .btn{width:100%;padding:9px 10px;font-size:.8rem}
+  .grid .card .price{font-size:.76rem}
+  .grid .card .foot{flex-direction:column;align-items:stretch;gap:8px}
+  .grid .card .price{text-align:center}
+
+  /* ---------- band ---------- */
+  .band{background:#fff;border-block:1px solid var(--line)}
+  .band .wrap{display:grid;gap:24px;align-items:center}
+  .band figure{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .band img{width:100%;height:auto}
+  .band h2{font-size:clamp(1.35rem,5.2vw,1.9rem);margin-bottom:10px}
+  .band p{color:var(--muted);margin:0 0 16px}
+  .band ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:8px}
+  .band li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem}
+  .band li::before{content:"";flex:0 0 7px;height:7px;border-radius:50%;background:var(--gold);margin-top:9px}
+
+  /* ---------- gallery ---------- */
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .gal figure{margin:0;border-radius:18px;overflow:hidden;position:relative;background:var(--lilac)}
+  .gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+  .gal figcaption{
+    position:absolute;inset-inline:0;bottom:0;padding:22px 14px 12px;color:#fff;font-size:.82rem;
+    background:linear-gradient(to top,rgba(30,17,34,.85),transparent);
+  }
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;gap:14px}
+  .step{
+    display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+    border-radius:16px;padding:16px 16px;
+  }
+  .num{
+    flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;
+    background:var(--lilac);color:var(--plum);font-weight:700;font-size:.92rem;
+    font-family:"Cairo",sans-serif;
+  }
+  .step b{display:block;font-size:.96rem;margin-bottom:2px}
+  .step span{color:var(--muted);font-size:.86rem;line-height:1.7}
+
+  /* ---------- about ---------- */
+  .about{background:var(--plum);color:#EFE3F2}
+  .about .wrap{display:grid;gap:26px}
+  .about h2{color:#fff;font-size:clamp(1.4rem,5.4vw,2rem)}
+  .about p{color:#D6C4DC;font-weight:300}
+  .about .quote{
+    border-inline-start:2px solid var(--gold);padding-inline-start:16px;color:#F0E6F3;
+    font-size:1rem;line-height:2;
+  }
+  .about .facts{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+  .fact{border:1px solid rgba(198,161,91,.28);border-radius:14px;padding:14px}
+  .fact b{display:block;font-family:"El Messiri",serif;color:var(--gold);font-size:1.02rem}
+  .fact span{font-size:.8rem;color:#CDB9D3}
+
+  /* ---------- contact / footer ---------- */
+  .contact{text-align:center;padding:56px 0}
+  .contact h2{font-size:clamp(1.4rem,5.6vw,2rem)}
+  .contact p{color:var(--muted);margin:10px auto 24px;max-width:40ch;font-size:.95rem}
+  .contact .cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .foot{border-top:1px solid var(--line);padding:26px 0 34px;font-size:.8rem;color:var(--muted)}
+  .foot .wrap{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+  .foot a:hover{color:var(--plum)}
+  .foot .demo{opacity:.75}
+  .foot nav{display:flex;gap:16px;flex-wrap:wrap}
+
+  /* reveal (only when JS is on, so content is never hidden without it) */
+  html.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  html.js .rv.in{opacity:1;transform:none}
+
+  @media (min-width:640px){
+    .feat{grid-template-columns:1fr 1fr}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .gal{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    section{padding:72px 0}
+  }
+  @media (min-width:900px){
+    .hero-art{
+      display:block;position:absolute;inset-inline-end:-70px;top:50%;width:330px;
+      transform:translateY(-50%) rotate(6deg);opacity:.10;border-radius:40px;pointer-events:none;
+    }
+    .hero .wrap{padding:72px 0 84px}
+    .about .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}
+    .grid{grid-template-columns:repeat(3,1fr);gap:20px}
+    .feat{gap:22px}
+  }
+  @media (prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top">
+      <img src="logo.png" alt="شعار سوما بيوتي">
+      <div>
+        <b>سوما بيوتي</b>
+        <span>SOMA BEAUTY</span>
+      </div>
+    </a>
+    <div class="spacer"></div>
+    <a class="btn btn-primary" href="https://ig.me/m/som_abeauty2">اطلبي على الرسائل</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <img class="hero-art" src="brand.jpg" alt="" aria-hidden="true">
+      <div class="brandtile"><img src="brand.jpg" alt="هوية سوما بيوتي"></div>
+      <span class="eyebrow">متجر سوما بيوتي</span>
+      <h1>منتجات طبيعية للعناية بالشعر والبشرة</h1>
+      <p class="lead">
+        زيوت وأعشاب وخلطات مجهزة بإيد سوما، من مكونات طبيعية، للعناية بالشعر والبشرة
+        وكل ما يخص جمالك. الطلب على رسائل إنستجرام، والتجهيز والتغليف على الطلب.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://ig.me/m/som_abeauty2">اطلبي على الرسائل</a>
+        <a class="btn btn-ghost" href="#products">شوفي المنتجات</a>
+      </div>
+      <div class="chips">
+        <span class="chip">زيوت عضوية</span>
+        <span class="chip">أعشاب هندية وعربية</span>
+        <span class="chip">تجهيز على الطلب</span>
+        <span class="chip">تغليف هدايا</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">الأكثر طلباً</span>
+        <h2>حاجتين الكل بيسأل عليهم</h2>
+        <p>من الكلام اللي مكتوب على منتجاتها نفسها.</p>
+      </div>
+      <div class="rule"></div>
+      <div class="feat">
+
+        <article class="card rv">
+          <div class="ph">
+            <img src="herbs.jpg" alt="أعشاب الشعر الطبيعية من سوما بيوتي" loading="lazy">
+            <span class="tag">حمام زيت</span>
+          </div>
+          <div class="body">
+            <h3>أعشاب الشعر الطبيعية</h3>
+            <p>
+              خلطة من الأعشاب الهندية والعربية: الأملا، القراص، الهدس، البرهمي، البهرينجراج،
+              الكركديه. تنقعينها في الزيت اللي تحبيه كام يوم، وتستخدمين الزيت الناتج حمام زيت
+              مغذي. بتقلل التساقط والتقصف وبتنضف فروة الرأس.
+            </p>
+            <div class="foot">
+              <div class="price">السعر على الرسائل<small>بنحدده معاك حسب الكمية</small></div>
+              <a class="btn btn-primary btn-sm" href="https://ig.me/m/som_abeauty2">استفسري</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card rv">
+          <div class="ph">
+            <img src="kids-set.jpg" alt="بكج سوما كير للأطفال" loading="lazy">
+            <span class="tag">عناية الأطفال</span>
+          </div>
+          <div class="body">
+            <h3>بكج سوما كير للأطفال</h3>
+            <p>
+              زيت للشعر وزيت للجسم في بكج واحد، تركيبة من الزيوت العضوية الباردة والطبيعية،
+              آمنة من الولادة ومناسبة للبشرة الحساسة. ملمس خفيف بيمتص بسرعة ومن غير أثر دهني.
+            </p>
+            <div class="foot">
+              <div class="price">السعر على الرسائل<small>بنحدده معاك حسب الكمية</small></div>
+              <a class="btn btn-primary btn-sm" href="https://ig.me/m/som_abeauty2">استفسري</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="products" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">كل المنتجات</span>
+        <h2>اللي موجود عند سوما</h2>
+        <p>الأسعار بتتحدد في الرسائل، لأن الكميات والتجهيز بيختلفوا من طلب لطلب.</p>
+      </div>
+      <div class="rule"></div>
+      <div class="grid">
+
+        <article class="card rv">
+          <div class="ph"><img src="kids-oil.jpg" alt="زيت الأطفال من سوما كير" loading="lazy"></div>
+          <div class="body">
+            <h3>زيت الأطفال</h3>
+            <p>زيت من الزيوت العضوية الباردة، بيرطب البشرة الحساسة وريحته هادية.</p>
+            <div class="foot">
+              <div class="price">السعر على الرسائل</div>
+              <a class="btn btn-ghost btn-sm" href="https://ig.me/m/som_abeauty2">اطلبي</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card rv">
+          <div class="ph"><img src="care-series.jpg" alt="سلسلة العناية بالشعر والبشرة" loading="lazy"></div>
+          <div class="body">
+            <h3>سلسلة العناية</h3>
+            <p>خلطات ومقشرات طبيعية للشعر والبشرة، بتتجهز على الطلب.</p>
+            <div class="foot">
+              <div class="price">السعر على الرسائل</div>
+              <a class="btn btn-ghost btn-sm" href="https://ig.me/m/som_abeauty2">اطلبي</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card rv">
+          <div class="ph"><img src="lips.jpg" alt="العناية بالشفايف من سوما بيوتي" loading="lazy"></div>
+          <div class="body">
+            <h3>العناية بالشفايف</h3>
+            <p>مرطب شفايف بخلاصة الورد ولوشن لامع، للاستخدام اليومي.</p>
+            <div class="foot">
+              <div class="price">السعر على الرسائل</div>
+              <a class="btn btn-ghost btn-sm" href="https://ig.me/m/som_abeauty2">اطلبي</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card rv">
+          <div class="ph"><img src="gift-box.jpg" alt="بوكسات هدايا من سوما بيوتي" loading="lazy"></div>
+          <div class="body">
+            <h3>بوكسات هدايا</h3>
+            <p>بوكس متغلف بتغليف سوما بيوتي ومعاه كارت إهداء، ينفع لأي مناسبة.</p>
+            <div class="foot">
+              <div class="price">السعر على الرسائل</div>
+              <a class="btn btn-ghost btn-sm" href="https://ig.me/m/som_abeauty2">اطلبي</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card rv">
+          <div class="ph"><img src="sghla.jpg" alt="الصغلة المغربية" loading="lazy"></div>
+          <div class="body">
+            <h3>الصغلة المغربية</h3>
+            <p>تنظيف عميق للبشرة، بتقلل الحبوب وبتساعد على توحيد لون البشرة.</p>
+            <div class="foot">
+              <div class="price">السعر على الرسائل</div>
+              <a class="btn btn-ghost btn-sm" href="https://ig.me/m/som_abeauty2">اطلبي</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card cta-card rv" style="background:var(--lilac);border-color:#E0D2E6">
+          <div class="body" style="justify-content:center;text-align:center;gap:12px;padding:26px 18px">
+            <h3 style="font-size:1.05rem">عندها حاجة تانية؟</h3>
+            <p>ابعتي رسالة وقوليلها عايزة إيه، وهي بتقولك المتاح والسعر.</p>
+            <a class="btn btn-primary btn-sm" href="https://ig.me/m/som_abeauty2">كلمي سوما</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">من جوا المتجر</span>
+        <h2>التجهيز والتغليف</h2>
+      </div>
+      <div class="gal">
+        <figure class="rv">
+          <img src="packing.jpg" alt="تجهيز طلبات سوما بيوتي" loading="lazy">
+          <figcaption>الطلبات بتتجهز وتتغلف واحدة واحدة</figcaption>
+        </figure>
+        <figure class="rv">
+          <img src="brand.jpg" alt="هوية سوما بيوتي" loading="lazy">
+          <figcaption>هوية سوما بيوتي</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">كيف تطلبين</span>
+        <h2>تلات خطوات وخلاص</h2>
+      </div>
+      <div class="steps">
+        <div class="step rv">
+          <div class="num">1</div>
+          <div><b>ابعتي رسالة</b><span>على إنستجرام، قوليلها المنتج والكمية.</span></div>
+        </div>
+        <div class="step rv">
+          <div class="num">2</div>
+          <div><b>اتفقوا على التفاصيل</b><span>السعر والتوصيل وطريقة الدفع، كله في الرسائل.</span></div>
+        </div>
+        <div class="step rv">
+          <div class="num">3</div>
+          <div><b>استلمي طلبك</b><span>بيتجهز وبيتغلف، وبيوصلك في مكانك.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">من نحن</span>
+        <h2>عالم صغير من الحاجات الطبيعية</h2>
+        <p class="quote">
+          «متجر سوما بيوتي للمنتجات الطبيعية للعناية بالجسم والشعر وكل ما يخص جمالك،
+          إن شاء الله أهلاً بيكي في عالمي الصغير.»
+        </p>
+        <p style="margin-top:16px">
+          كل منتج بيتجهز ويغلف لوحده، وكل طلب ليه اهتمامه. لو محتاجة نصيحة في إيه اللي يناسب
+          شعرك أو بشرتك، ابعتيلها رسالة وهي بترد عليك.
+        </p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>طبيعي</b><span>زيوت وأعشاب وخلطات من مكونات طبيعية</span></div>
+        <div class="fact"><b>على الطلب</b><span>التجهيز بيبدأ بعد ما تتفقوا</span></div>
+        <div class="fact"><b>للأطفال</b><span>تركيبات آمنة من الولادة</span></div>
+        <div class="fact"><b>هدايا</b><span>بوكسات متغلفة وكارت إهداء</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap">
+      <h2>جاهزة تطلبي؟</h2>
+      <p>كل الطلبات والاستفسارات على رسائل إنستجرام.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://ig.me/m/som_abeauty2">اطلبي على الرسائل</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/som_abeauty2/" target="_blank" rel="noopener">@som_abeauty2</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>© <span id="yr">2026</span> سوما بيوتي</div>
+    <nav>
+      <a href="https://www.instagram.com/som_abeauty2/" target="_blank" rel="noopener">إنستجرام</a>
+      <a href="https://www.threads.com/@som_abeauty2" target="_blank" rel="noopener">ثريدز</a>
+      <a href="https://ig.me/m/som_abeauty2">الرسائل</a>
+    </nav>
+    <div class="demo">نموذج تجريبي — تصميم: عماد ديدو</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var hdr = document.getElementById('hdr');
+  var onScroll = function(){ hdr.classList.toggle('on', window.scrollY > 8); };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  document.documentElement.classList.add('js');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+  }
+</script>
+</body>
+</html>
